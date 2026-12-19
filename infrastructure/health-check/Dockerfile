@@ -1,4 +1,4 @@
-FROM golang:latest
+FROM golang:1.28rc1
 LABEL MAINTAINER="Madhu Akula" INFO="Kubernetes Goat"
 
 WORKDIR /
